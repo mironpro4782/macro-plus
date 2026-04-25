@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "scriptconsole",
+  "version": "1.0.0",
+  "name": "Script Console",
+  "description": "In-game scripting console for player automation",
+  "authors": [
+    "Developer"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/scriptconsole/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.scriptconsole.ScriptConsoleClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
